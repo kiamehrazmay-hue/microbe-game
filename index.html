@@ -488,11 +488,10 @@ function renderCharacters(){
   characters.forEach((c, idx)=>{
     const card = document.createElement('div');
     card.className = 'char-card' + (idx===0 ? ' selected' : '');
-    card.innerHTML = 
-      <span class="char-emoji">${c.emoji}</span>
-      <div class="char-name">${c.name}</div>
-      <div class="char-role">${c.role}</div>
-    ;
+    card.innerHTML =
+  '<span class="char-emoji">' + c.emoji + '</span>' +
+  '<div class="char-name">' + c.name + '</div>' +
+  '<div class="char-role">' + c.role + '</div>';
     card.onclick = ()=>{
       document.querySelectorAll('.char-card').forEach(x=>x.classList.remove('selected'));
       card.classList.add('selected');
