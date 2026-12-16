@@ -26,11 +26,18 @@
     padding:20px;
     animation: fadeIn .6s ease;
   }
-  .screen.active { display:flex; flex-direction:column; align-items:center; justify-content:center; }
+  .screen.active {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+  }
 
-  @keyframes fadeIn { from{opacity:0; transform:translateY(15px);} to{opacity:1; transform:translateY(0);} }
+  @keyframes fadeIn {
+    from { opacity:0; transform:translateY(15px); }
+    to { opacity:1; transform:translateY(0); }
+  }
 
-  /* ===== صفحه اول ===== */
   #screen1 { position:relative; overflow:hidden; }
 
   .float-sticker {
@@ -87,11 +94,16 @@
     box-shadow: 0 10px 25px rgba(255,111,181,.45);
     transition: transform .2s, box-shadow .2s;
   }
-  .btn:hover { transform: translateY(-4px) scale(1.05); box-shadow: 0 16px 35px rgba(255,111,181,.6); }
+  .btn:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 16px 35px rgba(255,111,181,.6);
+  }
   .btn:active { transform: scale(.97); }
-  .btn.teal { background: linear-gradient(135deg,#3ec6c9,#7b5cff); box-shadow:0 10px 25px rgba(62,198,201,.45); }
+  .btn.teal {
+    background: linear-gradient(135deg,#3ec6c9,#7b5cff);
+    box-shadow:0 10px 25px rgba(62,198,201,.45);
+  }
 
-  /* ===== صفحه انتخاب کاراکتر ===== */
   .char-grid {
     display:flex;
     gap:25px;
@@ -119,8 +131,16 @@
     transform: scale(1.06);
   }
 
-  .char-emoji { font-size:70px; display:block; margin-bottom:10px; animation: bobbing 2.5s ease-in-out infinite; }
-  @keyframes bobbing { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-8px);} }
+  .char-emoji {
+    font-size:70px;
+    display:block;
+    margin-bottom:10px;
+    animation: bobbing 2.5s ease-in-out infinite;
+  }
+  @keyframes bobbing {
+    0%,100% { transform:translateY(0); }
+    50% { transform:translateY(-8px); }
+  }
   .char-name { font-weight:900; color:#4a3f7a; font-size:17px; }
   .char-role { font-size:13px; color:#8d84ad; margin-top:6px; }
 
@@ -138,8 +158,12 @@
   }
   .input-name:focus { border-color:#7b5cff; }
 
-  .hint { color:#7a6b9e; font-weight:700; margin: 8px 0 14px; font-size:16px; }
-/* ===== صفحه بازی ===== */
+  .hint {
+    color:#7a6b9e;
+    font-weight:700;
+    margin: 8px 0 14px;
+    font-size:16px;
+  }
   .game-wrap {
     width:min(900px, 96vw);
     background: rgba(255,255,255,.7);
@@ -191,7 +215,9 @@
   }
   .track-fill {
     position:absolute;
-    right:0; top:0; bottom:0;
+    right:0;
+    top:0;
+    bottom:0;
     background: linear-gradient(90deg,#3ec6c9,#7b5cff);
     border-radius:50px;
     width:0%;
@@ -207,7 +233,13 @@
     transition: right .6s cubic-bezier(.34,1.56,.64,1);
     filter: drop-shadow(0 4px 6px rgba(0,0,0,.2));
   }
-  .finish-flag { position:absolute; left:8px; top:50%; transform:translateY(-50%); font-size:34px; }
+  .finish-flag {
+    position:absolute;
+    left:8px;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:34px;
+  }
 
   .question-box {
     background:#fff;
@@ -216,10 +248,22 @@
     text-align:center;
     box-shadow: 0 10px 30px rgba(150,130,200,.15);
   }
-  .q-text { font-size:20px; font-weight:900; color:#4a3f7a; margin-bottom:20px; line-height:1.8; }
+  .q-text {
+    font-size:20px;
+    font-weight:900;
+    color:#4a3f7a;
+    margin-bottom:20px;
+    line-height:1.8;
+  }
 
-  .options { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
-  @media(max-width:600px){ .options{ grid-template-columns:1fr; } }
+  .options {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+  }
+  @media(max-width:600px) {
+    .options { grid-template-columns:1fr; }
+  }
 
   .option-btn {
     font-family:inherit;
@@ -233,16 +277,32 @@
     cursor:pointer;
     transition: all .2s;
   }
-  .option-btn:hover:not(:disabled) { background:#f0e9ff; border-color:#b9a4f5; transform:translateY(-3px); }
+  .option-btn:hover:not(:disabled) {
+    background:#f0e9ff;
+    border-color:#b9a4f5;
+    transform:translateY(-3px);
+  }
   .option-btn:disabled { cursor:default; }
-  .option-btn.correct { background:#d8f8e0; border-color:#43c96a; color:#1e7a3c; }
-  .option-btn.wrong { background:#ffe0e6; border-color:#ff5c7a; color:#b02a45; }
+  .option-btn.correct {
+    background:#d8f8e0;
+    border-color:#43c96a;
+    color:#1e7a3c;
+  }
+  .option-btn.wrong {
+    background:#ffe0e6;
+    border-color:#ff5c7a;
+    color:#b02a45;
+  }
 
-  .feedback { margin-top:16px; font-weight:900; font-size:20px; min-height:30px; }
+  .feedback {
+    margin-top:16px;
+    font-weight:900;
+    font-size:20px;
+    min-height:30px;
+  }
   .feedback.ok { color:#2eaa55; }
   .feedback.no { color:#e34562; }
 
-  /* ===== پایان ===== */
   .end-box {
     text-align:center;
     background: rgba(255,255,255,.75);
@@ -252,34 +312,34 @@
     border:3px solid #fff;
     box-shadow: 0 20px 60px rgba(150,130,200,.25);
   }
-  .end-emoji { font-size:90px; animation: bobbing 2s ease-in-out infinite; }
-  .end-title { font-size:34px; font-weight:900; color:#7b5cff; margin:12px 0; }
-  .end-text { color:#7a6b9e; font-weight:700; font-size:18px; margin-bottom:25px; }
-
-  /* ذرات پس زمینه */
-  .microbe {
-    position:absolute;
-    opacity:.35;
-    animation: drift 12s linear infinite;
-    pointer-events:none;
+  .end-emoji {
+    font-size:90px;
+    animation: bobbing 2s ease-in-out infinite;
   }
-  @keyframes drift {
-    0% { transform: translate(0,0) rotate(0deg); }
-    100% { transform: translate(60px,-80px) rotate(360deg); }
+  .end-title {
+    font-size:34px;
+    font-weight:900;
+    color:#7b5cff;
+    margin:12px 0;
+  }
+  .end-text {
+    color:#7a6b9e;
+    font-weight:700;
+    font-size:18px;
+    margin-bottom:25px;
   }
 </style>
 </head>
 <body>
 
-<!-- ================= صفحه ۱ : خوش آمد ================= -->
+<!-- ================= صفحه ۱ ================= -->
 <div id="screen1" class="screen active">
   <div class="float-sticker" style="top:8%; left:6%;">🦠</div>
   <div class="float-sticker" style="top:14%; right:8%; animation-delay:1s;">🔬</div>
   <div class="float-sticker" style="bottom:12%; left:10%; animation-delay:2s;">🧫</div>
-<div class="float-sticker" style="bottom:16%; right:6%; animation-delay:.5s;">🦠</div>
+  <div class="float-sticker" style="bottom:16%; right:6%; animation-delay:.5s;">🦠</div>
   <div class="float-sticker" style="top:42%; left:3%; animation-delay:1.7s; font-size:42px;">🧬</div>
   <div class="float-sticker" style="top:55%; right:3%; animation-delay:2.4s; font-size:42px;">🧪</div>
-
   <div class="title-box">
     <div class="game-title">ماجراجویی ریزه میزه ها 🔬</div>
     <div class="designer">طراح بازی: <span>سحر جدلی</span></div>
@@ -287,7 +347,7 @@
   </div>
 </div>
 
-<!-- ================= صفحه ۲ : انتخاب کاراکتر ================= -->
+<!-- ================= صفحه ۲ ================= -->
 <div id="screen2" class="screen">
   <h2 style="color:#4a3f7a; font-weight:900; font-size:28px; margin-bottom:5px;">قهرمان خودت رو انتخاب کن! 🎯</h2>
   <p class="hint">کدوم یکی از این ریزه میزه‌ها رو بیشتر دوست داری؟</p>
@@ -301,7 +361,7 @@
   <button class="btn teal" onclick="startGame()">🎮 برو به بازی</button>
 </div>
 
-<!-- ================= صفحه ۳ : بازی ================= -->
+<!-- ================= صفحه ۳ ================= -->
 <div id="screen3" class="screen">
   <div class="game-wrap">
     <div class="top-bar">
@@ -326,7 +386,7 @@
   </div>
 </div>
 
-<!-- ================= صفحه ۴ : پایان ================= -->
+<!-- ================= صفحه ۴ ================= -->
 <div id="screen4" class="screen">
   <div class="end-box">
     <div class="end-emoji" id="endEmoji">🏆</div>
@@ -337,17 +397,17 @@
 </div>
 
 <script>
-/* ============================================================
+/* =========================================================
    داده‌ها
-   ============================================================ */
-const characters = [
+   ========================================================= */
+var characters = [
   { emoji:'🦠', name:'میکروبی کوچولو', role:'جنگجوی ریزه‌میزه' },
   { emoji:'🧫', name:'سلول‌بان', role:'نگهبان بدن' },
   { emoji:'🧬', name:'دی‌ان‌ای‌سوار', role:'کد‌های حیات' },
   { emoji:'🛡️', name:'سپر ایمنی', role:'محافظ گلبول سفید' }
 ];
 
-const questions = [
+var questions = [
   {
     q:'کدام موجود زنده فقط با میکروسکوپ دیده می‌شود؟',
     options:['فیل 🐘','باکتری 🦠','درخت 🌳','گربه 🐱'],
@@ -375,151 +435,195 @@ const questions = [
   }
 ];
 
-/* ============================================================
-   صدا (Web Audio API) — بدون فایل خارجی
-   ============================================================ */
-let audioCtx = null;
-let musicTimer = null;
-let musicPlaying = false;
-let currentMusicType = null;
+/* =========================================================
+   صدا
+   ========================================================= */
+var audioCtx = null;
+var musicTimer = null;
+var musicPlaying = false;
+var currentMusicType = null;
 
-function initAudio(){
-  if(!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-  if(audioCtx.state === 'suspended') audioCtx.resume();
+function initAudio() {
+  if (!audioCtx) {
+    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  }
+  if (audioCtx.state === 'suspended') {
+    audioCtx.resume();
+  }
 }
 
-// نُت ساده
-function playTone(freq, start, dur, type='sine', vol=0.12){const o = audioCtx.createOscillator();
-  const g = audioCtx.createGain();
+function playTone(freq, start, dur, type, vol) {
+  if (!audioCtx) return;
+  type = type || 'sine';
+  vol = vol || 0.12;
+
+  var o = audioCtx.createOscillator();
+  var g = audioCtx.createGain();
   o.type = type;
   o.frequency.value = freq;
-  o.connect(g); g.connect(audioCtx.destination);
-  const t = audioCtx.currentTime + start;
+  o.connect(g);
+  g.connect(audioCtx.destination);
+
+  var t = audioCtx.currentTime + start;
   g.gain.setValueAtTime(0, t);
   g.gain.linearRampToValueAtTime(vol, t + 0.03);
   g.gain.exponentialRampToValueAtTime(0.001, t + dur);
+
   o.start(t);
   o.stop(t + dur + 0.05);
 }
 
-// موسیقی ملایم صفحه اول
-function startCalmMusic(){
+function startCalmMusic() {
   initAudio();
   stopMusic();
   currentMusicType = 'calm';
   musicPlaying = true;
-  const notes = [261.63, 293.66, 329.63, 392.00, 329.63, 293.66]; // دو ر می سل ...
-  let i = 0;
-  const loop = () => {
-    if(!musicPlaying || currentMusicType !== 'calm') return;
+
+  var notes = [261.63, 293.66, 329.63, 392.00, 329.63, 293.66];
+  var i = 0;
+  function loop() {
+    if (!musicPlaying || currentMusicType !== 'calm') return;
     playTone(notes[i % notes.length], 0, 0.9, 'sine', 0.05);
     i++;
-  };
+  }
+
   loop();
   musicTimer = setInterval(loop, 900);
 }
 
-// موسیقی هیجان‌انگیز بازی
-function startGameMusic(){
+function startGameMusic() {
   initAudio();
   stopMusic();
   currentMusicType = 'game';
   musicPlaying = true;
-  const bass = [130.81, 130.81, 155.56, 174.61];
-  let i = 0;
-  const loop = () => {
-    if(!musicPlaying || currentMusicType !== 'game') return;
+
+  var bass = [130.81, 130.81, 155.56, 174.61];
+  var i = 0;
+
+  function loop() {
+    if (!musicPlaying || currentMusicType !== 'game') return;
     playTone(bass[i % bass.length], 0, 0.28, 'triangle', 0.08);
-    playTone(bass[i % bass.length]*2, 0.15, 0.15, 'square', 0.04);
+    playTone(bass[i % bass.length] * 2, 0.15, 0.15, 'square', 0.04);
     i++;
-  };
+  }
+
   loop();
   musicTimer = setInterval(loop, 300);
 }
 
-function stopMusic(){
+function stopMusic() {
   musicPlaying = false;
-  if(musicTimer){ clearInterval(musicTimer); musicTimer = null; }
+  if (musicTimer) {
+    clearInterval(musicTimer);
+    musicTimer = null;
+  }
 }
 
-// صدای تشویق (آرپژ صعودی شاد)
-function playCheer(){
+function playCheer() {
   initAudio();
-  const seq = [523.25, 659.25, 783.99, 1046.50];
-  seq.forEach((f,idx) => playTone(f, idx*0.09, 0.25, 'sine', 0.14));
-  // تشویق دست زدن
-  setTimeout(()=>{
-    for(let k=0;k<6;k++){
-      playTone(1200 + Math.random()*400, k*0.05, 0.05, 'square', 0.03);
+  var seq = [523.25, 659.25, 783.99, 1046.50];
+  for (var idx = 0; idx < seq.length; idx++) {
+    playTone(seq[idx], idx * 0.09, 0.25, 'sine', 0.14);
+  }
+  setTimeout(function () {
+    for (var k = 0; k < 6; k++) {
+      playTone(1200 + Math.random() * 400, k * 0.05, 0.05, 'square', 0.03);
     }
   }, 400);
 }
 
-// صدای اشتباه
-function playWrong(){
+function playWrong() {
   initAudio();
   playTone(220, 0, 0.25, 'sawtooth', 0.1);
   playTone(165, 0.15, 0.35, 'sawtooth', 0.1);
 }
 
-/* ============================================================
-   ناوبری صفحه‌ها
-   ============================================================ */
-function show(id){
-  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
-  document.getElementById(id).classList.add('active');
+/* =========================================================
+   ناوبری
+   ========================================================= */
+function show(id) {
+  var screens = document.querySelectorAll('.screen');
+  for (var i = 0; i < screens.length; i++) {
+    screens[i].classList.remove('active');
+  }
+  var target = document.getElementById(id);
+  if (target) target.classList.add('active');
 }
 
-function goToScreen2(){
+function goToScreen2() {
   initAudio();
   stopMusic();
-  startCalmMusic(); // موسیقی ملایم ادامه در انتخاب
+  startCalmMusic();
   show('screen2');
 }
 
-/* ============================================================
-   صفحه انتخاب کاراکتر
-   ============================================================ */
-let selectedChar = characters[0];
+/* =========================================================
+   انتخاب کاراکتر
+   ========================================================= */
+var selectedChar = characters[0];
 
-function renderCharacters(){
-  const grid = document.getElementById('charGrid');
+function renderCharacters() {
+  var grid = document.getElementById('charGrid');
   grid.innerHTML = '';
-  characters.forEach((c, idx)=>{
-    const card = document.createElement('div');
-    card.className = 'char-card' + (idx===0 ? ' selected' : '');
-    card.innerHTML =
-  '<span class="char-emoji">' + c.emoji + '</span>' +
-  '<div class="char-name">' + c.name + '</div>' +
-  '<div class="char-role">' + c.role + '</div>';
-    card.onclick = ()=>{
-      document.querySelectorAll('.char-card').forEach(x=>x.classList.remove('selected'));
-      card.classList.add('selected');
-      selectedChar = c;
-      playTone(660, 0, 0.1, 'sine', 0.08);
-    };
+
+  for (var idx = 0; idx < characters.length; idx++) {
+    var c = characters[idx];
+    var card = document.createElement('div');
+    card.className = 'char-card' + (idx === 0 ? ' selected' : '');
+
+    var emojiSpan = document.createElement('span');
+    emojiSpan.className = 'char-emoji';
+    emojiSpan.textContent = c.emoji;
+
+    var nameDiv = document.createElement('div');
+    nameDiv.className = 'char-name';
+    nameDiv.textContent = c.name;
+
+    var roleDiv = document.createElement('div');
+    roleDiv.className = 'char-role';
+    roleDiv.textContent = c.role;
+
+    card.appendChild(emojiSpan);
+    card.appendChild(nameDiv);
+    card.appendChild(roleDiv);
+
+    card.onclick = (function (ch, el) {
+      return function () {
+        var all = document.querySelectorAll('.char-card');
+        for (var i = 0; i < all.length; i++) {
+          all[i].classList.remove('selected');
+        }
+        el.classList.add('selected');
+        selectedChar = ch;
+        playTone(660, 0, 0.1, 'sine', 0.08);
+      };
+    })(c, card);
+
     grid.appendChild(card);
-  });
+  }
 }
+
 renderCharacters();
 
-/* ============================================================
-   شروع بازی
-   ============================================================ */
-let currentQ = 0;
-let heroName = '';
-let correctCount = 0;
-let locked = false;
+/* =========================================================
+   بازی
+   ========================================================= */
+var currentQ = 0;
+var heroName = '';
+var correctCount = 0;
+var locked = false;
 
-function startGame(){
+function startGame() {
   initAudio();
-  const nameInput = document.getElementById('heroName').value.trim();
-  heroName = nameInput || 'قهرمان ریزه‌میزه';
+
+  var nameInput = document.getElementById('heroName');
+  var nameValue = nameInput ? nameInput.value.trim() : '';
+  heroName = nameValue || 'قهرمان ریزه‌میزه';
+
   currentQ = 0;
   correctCount = 0;
   locked = false;
 
-  // تنظیم هدر
   document.getElementById('playerAvatar').textContent = selectedChar.emoji;
   document.getElementById('playerName').textContent = heroName;
   document.getElementById('runner').textContent = selectedChar.emoji;
@@ -529,46 +633,53 @@ function startGame(){
   show('screen3');
   loadQuestion();
 }
-/* ============================================================
-   بارگذاری سوال
-   ============================================================ */
-function loadQuestion(){
+
+function loadQuestion() {
   locked = false;
-  const q = questions[currentQ];
-  document.getElementById('feedback').textContent = '';
-  document.getElementById('feedback').className = 'feedback';
+  var q = questions[currentQ];
+
+  var fb = document.getElementById('feedback');
+  fb.textContent = '';
+  fb.className = 'feedback';
   document.getElementById('questionText').textContent = q.q;
-document.getElementById('progressInfo').textContent = 'مأموریت ' + (currentQ + 1) + ' از ' + questions.length;
-  // نوار پیشرفت
-  const pct = (currentQ / questions.length) * 100;
+  document.getElementById('progressInfo').textContent =
+    'مأموریت ' + (currentQ + 1) + ' از ' + questions.length;
+
+  var pct = (currentQ / questions.length) * 100;
   document.getElementById('trackFill').style.width = pct + '%';
   document.getElementById('runner').style.right = pct + '%';
 
-  const box = document.getElementById('optionsBox');
+  var box = document.getElementById('optionsBox');
   box.innerHTML = '';
-  q.options.forEach((opt, idx)=>{
-    const btn = document.createElement('button');
+
+  for (var idx = 0; idx < q.options.length; idx++) {
+    var btn = document.createElement('button');
     btn.className = 'option-btn';
-    btn.textContent = opt;
-    btn.onclick = ()=> answer(idx, btn);
+    btn.textContent = q.options[idx];
+
+    btn.onclick = (function (i, b) {
+      return function () {
+        answer(i, b);
+      };
+    })(idx, btn);
+
     box.appendChild(btn);
-  });
+  }
 }
 
-/* ============================================================
-   پاسخ
-   ============================================================ */
-function answer(idx, btn){
-  if(locked) return;
+function answer(idx, btn) {
+  if (locked) return;
   locked = true;
 
-  const q = questions[currentQ];
-  const allBtns = document.querySelectorAll('.option-btn');
-  allBtns.forEach(b=>b.disabled = true);
+  var q = questions[currentQ];
+  var allBtns = document.querySelectorAll('.option-btn');
+  for (var i = 0; i < allBtns.length; i++) {
+    allBtns[i].disabled = true;
+  }
 
-  const fb = document.getElementById('feedback');
+  var fb = document.getElementById('feedback');
 
-  if(idx === q.correct){
+  if (idx === q.correct) {
     btn.classList.add('correct');
     fb.textContent = '✅ آفرین! درست بود 🎉';
     fb.className = 'feedback ok';
@@ -577,7 +688,9 @@ function answer(idx, btn){
     setTimeout(nextQuestion, 1400);
   } else {
     btn.classList.add('wrong');
-    allBtns[q.correct].classList.add('correct');
+    if (allBtns[q.correct]) {
+      allBtns[q.correct].classList.add('correct');
+    }
     fb.textContent = '❌ اشکالی نداره، جواب درست رو ببین 👀';
     fb.className = 'feedback no';
     playWrong();
@@ -585,13 +698,10 @@ function answer(idx, btn){
   }
 }
 
-/* ============================================================
-   سوال بعدی / پایان
-   ============================================================ */
-function nextQuestion(){
+function nextQuestion() {
   currentQ++;
-  if(currentQ >= questions.length){
-    // نوار پیشرفت کامل
+
+  if (currentQ >= questions.length) {
     document.getElementById('trackFill').style.width = '100%';
     document.getElementById('runner').style.right = '100%';
     setTimeout(endGame, 700);
@@ -600,49 +710,55 @@ function nextQuestion(){
   }
 }
 
-function endGame(){
+function endGame() {
   stopMusic();
 
-  const total = questions.length;
-  const pct = Math.round((correctCount / total) * 100);
+  var total = questions.length;
+  var pct = Math.round((correctCount / total) * 100);
 
-  document.getElementById('endEmoji').textContent = pct >= 80 ? '🏆' : pct >= 50 ? '🎖️' : '🌱';
-document.getElementById('endTitle').textContent =
-  pct >= 80 ? 'عالی بود ' + heroName + '!' :
-  pct >= 50 ? 'خوب بود ' + heroName + '!' :
-  'تلاشت قابل تقدیره ' + heroName + '!';
+  document.getElementById('endEmoji').textContent =
+    pct >= 80 ? '🏆' : pct >= 50 ? '🎖️' : '🌱';
+
+  var titleText;
+  if (pct >= 80) {
+    titleText = 'عالی بود ' + heroName + '!';
+  } else if (pct >= 50) {
+    titleText = 'خوب بود ' + heroName + '!';
+  } else {
+    titleText = 'تلاشت قابل تقدیره ' + heroName + '!';
+  }
+  document.getElementById('endTitle').textContent = titleText;
+
+  var extra;
+  if (pct >= 80) {
+    extra = '✨ تو یک قهرمان واقعی دنیای میکروسکوپی هستی!';
+  } else if (pct >= 50) {
+    extra = '💪 یه بار دیگه بازی کن تا حرفه‌ای‌تر بشی!';
+  } else {
+    extra = '🔬 دنیای میکروسکوپی منتظرته، دوباره تلاش کن!';
+  }
 
   document.getElementById('endText').innerHTML =
-    تو ${correctCount} از ${total} مأموریت رو با موفقیت انجام دادی.<br> +
-    امتیاز تو: <b>${pct}٪</b><br> +
-    (pct >= 80 ? '✨ تو یک قهرمان واقعی دنیای میکروسکوپی هستی!' :
-     pct >= 50 ? '💪 یه بار دیگه بازی کن تا حرفه‌ای‌تر بشی!' :
-     '🔬 دنیای میکروسکوپی منتظرته، دوباره تلاش کن!');
+    'تو ' + correctCount + ' از ' + total + ' مأموریت رو با موفقیت انجام دادی.<br>' +
+    'امتیاز تو: <b>' + pct + '٪</b><br>' + extra;
 
   show('screen4');
 }
 
-/* ============================================================
-   بازی دوباره
-   ============================================================ */
-function restartGame(){
+function restartGame() {
   stopMusic();
   currentQ = 0;
   correctCount = 0;
   show('screen1');
-  // شروع مجدد موسیقی ملایم
   setTimeout(startCalmMusic, 300);
 }
 
-/* ============================================================
-   شروع صدا با اولین تعامل کاربر (به خاطر سیاست مرورگرها)
-   ============================================================ */
-document.addEventListener('click', function once(){
+/* فعال‌سازی صدا با اولین کلیک */
+document.addEventListener('click', function once() {
   initAudio();
-  if(!musicPlaying) startCalmMusic();
+  if (!musicPlaying) startCalmMusic();
   document.removeEventListener('click', once);
 }, { once:true });
-
 </script>
 </body>
 </html>
