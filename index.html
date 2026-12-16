@@ -538,8 +538,7 @@ function loadQuestion(){
   document.getElementById('feedback').textContent = '';
   document.getElementById('feedback').className = 'feedback';
   document.getElementById('questionText').textContent = q.q;
-  document.getElementById('progressInfo').textContent = مأموریت ${currentQ+1} از ${questions.length};
-
+document.getElementById('progressInfo').textContent = 'مأموریت ' + (currentQ + 1) + ' از ' + questions.length;
   // نوار پیشرفت
   const pct = (currentQ / questions.length) * 100;
   document.getElementById('trackFill').style.width = pct + '%';
@@ -608,10 +607,10 @@ function endGame(){
   const pct = Math.round((correctCount / total) * 100);
 
   document.getElementById('endEmoji').textContent = pct >= 80 ? '🏆' : pct >= 50 ? '🎖️' : '🌱';
-  document.getElementById('endTitle').textContent =
-    pct >= 80 ? عالی بود ${heroName}! :
-    pct >= 50 ? خوب بود ${heroName}! :
-    تلاشت قابل تقدیره ${heroName}!;
+document.getElementById('endTitle').textContent =
+  pct >= 80 ? 'عالی بود ' + heroName + '!' :
+  pct >= 50 ? 'خوب بود ' + heroName + '!' :
+  'تلاشت قابل تقدیره ' + heroName + '!';
 
   document.getElementById('endText').innerHTML =
     تو ${correctCount} از ${total} مأموریت رو با موفقیت انجام دادی.<br> +
